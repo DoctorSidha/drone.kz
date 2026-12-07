@@ -29840,60 +29840,6 @@ LCP-12MAX-CASE-MOJ
 
 
 
-## Название: Защита пропеллеров для DJI Air 3 Propeller Guard
-
-### Идентификатор:
-
-58560
-
-### Описание:
-
-
-
-### Ссылка на товар:
-
-https://drone.kz/product/zashchita-propellerov-dlya-dji-air-3-propeller-guard/
-
-### Характеристики:
-
-#### Тип:
-
-защита пропеллеров
-
-#### Бренд:
-
-dji
-
-#### Модель товара:
-
-DJI Air 3 Propeller Guard
-
-#### Артикул:
-
-Air 3 Propeller Guard
-
-#### Модель:
-
-Mavic Air 
-
-#### Цвет:
-
-серый
-
-#### Дополнительные возможности:
-
-быстрая сборка и разборка / безопасность полета / защита людей и предметов от вращающихся пропеллеров
-
-#### Комплектация:
-
-Защита пропеллеров для DJI Air 3 Propeller Guard
-
-
-
-
-
-
-
 ## Название: Зарядная станция DJI FPV Battery Charging Hub
 
 ### Идентификатор:
@@ -32523,6 +32469,60 @@ X4S-CS-SHUTTER
 #### Комплектация:
 
 Фильтры PolarPro Cinema Series Shutter Collection | DJI Zenmuse X4S - 3 шт
+
+#### Срок гарантии производителя, m:
+
+12
+
+
+
+
+
+
+
+## Название: Комплект фильтров PolarPro Cinema Series Vivid Collection | DJI Zenmuse X4S 3-Pack
+
+### Идентификатор:
+
+58621
+
+### Описание:
+
+
+
+### Ссылка на товар:
+
+https://drone.kz/product/komplekt-filtrov-polarpro-cinema-series-vivid-collection-dji-zenmuse-x4s-3-pack/
+
+### Характеристики:
+
+#### Тип:
+
+светофильтр
+
+#### Бренд:
+
+polarpro
+
+#### Модель товара:
+
+Cinema Series Vivid Collection для DJI Zenmuse X4S 3-Pack
+
+#### Корпус:
+
+алюминий, оптическое стекло
+
+#### Артикул:
+
+X4S-CS-VIVID
+
+#### Дополнительные возможности:
+
+1* ND4/PL / 1* ND8/PL / 1* ND16/PL
+
+#### Комплектация:
+
+Фильтры PolarPro Cinema Series Vivid Collection | DJI Zenmuse X4S - 3 шт / Кейс - 1 шт
 
 #### Срок гарантии производителя, m:
 
